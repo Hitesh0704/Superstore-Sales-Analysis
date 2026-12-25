@@ -39,6 +39,7 @@ Data visualisation
 Interactive Power BI dashboard
 
 Dashboard Preview
+<img width="1168" height="658" alt="image" src="https://github.com/user-attachments/assets/562c971f-01db-4823-82e7-794bec1f4565" />
 
 
 
